@@ -12,16 +12,16 @@ Design and develop a functional web-based IT Help Desk Ticket Management System 
 
 | PBI # | PBI Title | Story Points | Assigned To | Sprint |
 |---|---|---|---|---|
-| 0 | Tech Debt: Set Up ASP.NET Core Project | TBD | TBD | TBD |
-| 1 | KA: Analyze Requirements and Design Help Desk System | TBD | TBD | TBD |
-| 2 | Feature: Create Ticket Model and Database | TBD | TBD | TBD |
-| 3 | Feature: Submit IT Support Tickets | TBD | TBD | TBD |
-| 4 | Feature: View and Track Support Tickets | TBD | TBD | TBD |
-| 5 | Feature: Update Ticket Status | TBD | TBD | TBD |
-| 6 | Feature: Create Self-Service Troubleshooting Knowledge Base | TBD | TBD | TBD |
-| 7 | Feature: Create Help Desk Dashboard | TBD | TBD | TBD |
-| 8 | Tech Debt: Test and Review Application | TBD | TBD | TBD |
-| 9 | KA: Document System and Knowledge Acquired | TBD | TBD | TBD |
+| 0 | Tech Debt: Set Up ASP.NET Core Project | TBD | Adam | TBD |
+| 1 | KA: Analyze Requirements and Design Help Desk System | TBD | Adam | TBD |
+| 2 | Feature: Create Ticket Model and Database | TBD | Adam | TBD |
+| 3 | Feature: Submit IT Support Tickets | TBD | Adam | TBD |
+| 4 | Feature: View and Track Support Tickets | TBD | Adam | TBD |
+| 5 | Feature: Update Ticket Status | TBD | Adam | TBD |
+| 6 | Feature: Create Self-Service Troubleshooting Knowledge Base | TBD | Adam | TBD |
+| 7 | Feature: Create Help Desk Dashboard | TBD | Adam | TBD |
+| 8 | Tech Debt: Test and Review Application | TBD | Adam | TBD |
+| 9 | KA: Document System and Knowledge Acquired | TBD | Adam | TBD |
 
 ## Backlog Notes
 
